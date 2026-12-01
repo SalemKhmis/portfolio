@@ -105,3 +105,14 @@ php artisan test
    php artisan view:cache
    ```
 4. Ensure `storage/` and `bootstrap/cache/` are writable by your web server user.
+
+## Deploying to Vercel
+
+This project includes [vercel.json](vercel.json), [api/index.php](api/index.php), and [.vercelignore](.vercelignore) so Vercel runs Vite (`npm run build` into `public/`) and routes PHP requests through `vercel-php@0.7.4` instead of looking for a static `dist/` folder.
+
+1. In your Vercel project settings (**Settings → Build and Deployment**), leave Framework Preset as **Other** (handled by `vercel.json`).
+2. Add the required Environment Variables in **Settings → Environment Variables**:
+   - `APP_KEY` — copy your generated `base64:...` key from `.env` (or run `php artisan key:generate --show`)
+   - `APP_URL` — your Vercel deployment URL (e.g. `https://your-project.vercel.app`)
+   - `CONTACT_RECIPIENT_EMAIL` (and optional `MAIL_MAILER=smtp`, `MAIL_HOST`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD`, `MAIL_FROM_ADDRESS`)
+3. Push to GitHub (`git push -u origin main`) to trigger the deployment.

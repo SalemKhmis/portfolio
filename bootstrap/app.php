@@ -13,6 +13,9 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        // Trust reverse proxy headers (e.g. Vercel HTTPS edge)
+        $middleware->trustProxies(at: '*');
+
         // SetLocale must run before HandleInertiaRequests::share() evaluates __()
         $middleware->web(append: [
             SetLocale::class,
