@@ -1,0 +1,5 @@
+User-agent: *
+Disallow:
+
+# Update the host below to your production domain before deploying
+Sitemap: /sitemap.xml
