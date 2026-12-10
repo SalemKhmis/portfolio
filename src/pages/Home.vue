@@ -16,54 +16,67 @@ const lightboxIndex = ref(null);
     <div>
         <!-- Hero Section -->
         <section class="relative flex min-h-[82vh] items-center overflow-hidden bg-clay-charcoal text-white">
-            <video
-                autoplay
-                muted
-                loop
-                playsinline
-                preload="metadata"
-                :poster="homePage.hero.media.poster"
-                :aria-label="homePage.hero.media_alt"
-                class="absolute inset-0 h-full w-full object-cover opacity-55"
-            >
-                <source :src="homePage.hero.media.video" type="video/webm" />
-            </video>
+            <img
+                :src="homePage.hero.media.poster"
+                :alt="homePage.hero.media_alt"
+                class="absolute inset-0 h-full w-full object-cover opacity-35"
+            />
 
             <div
-                class="absolute inset-0 bg-gradient-to-t from-clay-charcoal via-clay-charcoal/65 to-clay-charcoal/45"
+                class="absolute inset-0 bg-gradient-to-r from-clay-charcoal via-clay-charcoal/85 to-clay-charcoal/55 rtl:bg-gradient-to-l"
                 aria-hidden="true"
             />
 
-            <div class="container-editorial relative z-10 py-20 sm:py-28">
-                <div class="max-w-3xl space-y-6 text-start">
-                    <p class="text-xs font-semibold uppercase tracking-[0.25em] text-clay-sand">
-                        {{ homePage.hero.eyebrow }}
-                    </p>
-                    <h1 class="font-serif text-5xl font-semibold leading-[1.08] tracking-tight text-white sm:text-6xl lg:text-7xl">
-                        {{ homePage.hero.name }}
-                    </h1>
-                    <p class="font-serif text-2xl font-medium text-clay-sand sm:text-3xl">
-                        {{ homePage.hero.title }}
-                    </p>
-                    <p class="max-w-2xl text-base leading-relaxed text-clay-cream/90 sm:text-lg">
-                        {{ homePage.hero.subtitle }}
-                    </p>
+            <div class="container-editorial relative z-10 py-16 sm:py-24">
+                <div class="grid items-center gap-10 lg:grid-cols-12">
+                    <div class="space-y-6 text-start lg:col-span-7">
+                        <p class="text-xs font-semibold uppercase tracking-[0.25em] text-clay-sand">
+                            {{ homePage.hero.eyebrow }}
+                        </p>
+                        <h1 class="font-serif text-5xl font-semibold leading-[1.08] tracking-tight text-white sm:text-6xl lg:text-7xl">
+                            {{ homePage.hero.name }}
+                        </h1>
+                        <p class="font-serif text-2xl font-medium text-clay-sand sm:text-3xl">
+                            {{ homePage.hero.title }}
+                        </p>
+                        <p class="max-w-2xl text-base leading-relaxed text-clay-cream/90 sm:text-lg">
+                            {{ homePage.hero.subtitle }}
+                        </p>
 
-                    <div class="flex flex-wrap items-center gap-3.5 pt-3">
-                        <BaseButton :href="`/${locale}/portfolio`" variant="primary">
-                            {{ homePage.hero.primary_cta }}
-                        </BaseButton>
-                        <BaseButton :href="`/${locale}/contact`" variant="outline-light">
-                            {{ homePage.hero.secondary_cta }}
-                        </BaseButton>
-                        <a
-                            v-if="contactChannels.cv_path"
-                            :href="contactChannels.cv_path"
-                            :download="contactChannels.cv_filename"
-                            class="inline-flex items-center gap-2 px-3 py-2 text-sm font-medium text-clay-sand underline decoration-clay-sand/40 underline-offset-4 transition hover:text-white"
-                        >
-                            <span>{{ actions.download_cv }}</span>
-                        </a>
+                        <div class="flex flex-wrap items-center gap-3.5 pt-3">
+                            <BaseButton :href="`/${locale}/portfolio`" variant="primary">
+                                {{ homePage.hero.primary_cta }}
+                            </BaseButton>
+                            <BaseButton :href="`/${locale}/contact`" variant="outline-light">
+                                {{ homePage.hero.secondary_cta }}
+                            </BaseButton>
+                            <a
+                                v-if="contactChannels.cv_path"
+                                :href="contactChannels.cv_path"
+                                :download="contactChannels.cv_filename"
+                                class="inline-flex items-center gap-2 px-3 py-2 text-sm font-medium text-clay-sand underline decoration-clay-sand/40 underline-offset-4 transition hover:text-white"
+                            >
+                                <span>{{ actions.download_cv }}</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Portrait Video Showcase of Salem at the Wheel -->
+                    <div class="flex justify-center lg:col-span-5 lg:justify-end">
+                        <div class="relative aspect-[9/16] w-full max-w-[300px] overflow-hidden rounded-3xl border border-white/15 bg-black/40 shadow-2xl sm:max-w-[330px]">
+                            <video
+                                autoplay
+                                muted
+                                loop
+                                playsinline
+                                preload="metadata"
+                                :poster="homePage.hero.media.videoPoster"
+                                :aria-label="homePage.hero.media_alt"
+                                class="h-full w-full object-cover"
+                            >
+                                <source :src="homePage.hero.media.video" type="video/mp4" />
+                            </video>
+                        </div>
                     </div>
                 </div>
             </div>

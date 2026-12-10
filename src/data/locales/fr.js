@@ -67,7 +67,7 @@ export default {
             "primary_cta": "Découvrir mes créations",
             "secondary_cta": "Me contacter",
             "scroll_hint": "Défiler pour découvrir",
-            "media_alt": "Vidéo illustrative de tournage sur tour de potier (visuel temporaire de substitution)"
+            "media_alt": "Salem Khmis tournant un grand pot en céramique dans son atelier en Tunisie"
         },
         "intro": {
             "eyebrow": "Parcours & Maîtrise",
@@ -133,8 +133,8 @@ export default {
                 "text": "Engagé dans un enseignement concret qui aide les apprenants et apprentis à acquérir autonomie et maîtrise au tour."
             }
         ],
-        "portrait_alt": "Photographie illustrative d’un artisan façonnant l’argile sur un tour (visuel de substitution)",
-        "studio_alt": "Photographie illustrative d’étagères d’atelier de céramique (visuel de substitution)"
+        "portrait_alt": "Salem Khmis assis au tour façonnant un grand vase devant ses étagères de séchage",
+        "studio_alt": "Rangée d’amphores céramiques ajourées réalisées dans l’atelier de Salem Khmis"
     },
     "experience": {
         "page": {
@@ -157,7 +157,7 @@ export default {
                     "Préparation de la terre et façonnage de pièces céramiques aux formats variés.",
                     "Développement d’une connaissance complète du processus global de production."
                 ],
-                "alt": "Photographie illustrative de poterie artisanale traditionnelle (visuel de substitution)"
+                "alt": "Salem Khmis tournant l’argile devant des étagères de vases traditionnels"
             },
             "art_de_porterie": {
                 "period": "8 Ans",
@@ -176,7 +176,7 @@ export default {
                     "Planification de la production pour honorer de grands volumes dans les délais.",
                     "Contrôle rigoureux de la qualité et de la régularité des séries."
                 ],
-                "alt": "Photographie illustrative de gestion d’atelier céramique (visuel de substitution)"
+                "alt": "Atelier Art de Porterie avec grands vases sculptés en céramique"
             }
         }
     },
@@ -186,7 +186,7 @@ export default {
             "title": "Céramiques, Formes & Production d’Atelier",
             "subtitle": "Découvrez l’éventail des pièces réalisées par Salem Khmis : créations décoratives, utilitaires du quotidien et séries sur mesure."
         },
-        "placeholder_note": "Note visuelle : Les photographies affichées sont des visuels libres de droits temporaires servant de maquette en attendant l’intégration des photos authentiques de l’atelier de Salem Khmis.",
+        "placeholder_note": "Note d’authenticité : Le tournage sur tour, les grands vases sculptés, les lanternes ajourées, les pots festonnés et les claies de séchage présentent les véritables pièces et l’atelier de Salem Khmis ; les autres catégories conservent des visuels temporaires.",
         "categories": {
             "all": "Toutes les œuvres",
             "wheel_throwing": "Tournage sur Tour",
@@ -199,14 +199,14 @@ export default {
         },
         "items": {
             "wheel-amphora": {
-                "title": "Grand Vase Tourné",
-                "description": "Silhouette verticale équilibrée réalisée au tour, avec col finement dessiné et pied tournassé avec soin.",
-                "alt": "Vase tourné en céramique (image temporaire)"
+                "title": "Grand Vase Deux Étages au Tour",
+                "description": "Silhouette imposante tournée puis profilée à l’estèque sur le tour de potier pour une symétrie nette.",
+                "alt": "Salem Khmis façonnant un grand vase à deux étages sur le tour de potier"
             },
             "wheel-bowl-set": {
-                "title": "Série de Bols Tournés",
-                "description": "Dimensions régulières et parois homogènes obtenues grâce à une gestuelle maîtrisée au tour.",
-                "alt": "Série de bols en poterie tournée (image temporaire)"
+                "title": "Tournage de Grand Format en Série",
+                "description": "Salem Khmis au tour façonnant de grands pots uniformes devant les étagères remplies de pièces identiques.",
+                "alt": "Salem Khmis tournant un grand pot en argile dans son atelier"
             },
             "handmade-tableware": {
                 "title": "Arts de la Table Artisanaux",
@@ -214,24 +214,24 @@ export default {
                 "alt": "Vaisselle artisanale en céramique (image temporaire)"
             },
             "traditional-pitcher": {
-                "title": "Pichet d’Inspiration Traditionnelle",
-                "description": "Forme utilitaire classique rendant hommage au patrimoine potier tunisien et méditerranéen.",
-                "alt": "Pichet traditionnel en céramique (image temporaire)"
+                "title": "Amphores Ajourées à Deux Anses",
+                "description": "Série de pièces traditionnelles ajourées à la main avec doubles anses modelées dans le respect du savoir-faire tunisien.",
+                "alt": "Rangée d’amphores ajourées à deux anses réalisées par Salem Khmis"
             },
             "sculptural-vase": {
-                "title": "Vase Décoratif en Terre Cuite",
-                "description": "Pièce décorative aux tons chauds destinée aux intérieurs résidentiels, hôteliers ou galeries.",
-                "alt": "Vase décoratif en terre cuite (image temporaire)"
+                "title": "Grands Vases Sculptés Émaillés",
+                "description": "Vases décoratifs à volumes géométriques et sphériques revêtus d’émaux crème, ivoire, jaune doux et rose terre.",
+                "alt": "Grands vases sculptés finis et émaillés par Salem Khmis"
             },
             "textured-decor-vessel": {
-                "title": "Objet Décoratif Texturé",
-                "description": "Travail de gravure et de texture manuelle réalisé à consistance cuir.",
-                "alt": "Objet décoratif en céramique texturée (image temporaire)"
+                "title": "Lanterne Sphérique Ajourée à la Main",
+                "description": "Découpe géométrique minutieuse à consistance cuir et ailettes sculptées en relief sur girelle.",
+                "alt": "Lanterne sphérique en céramique ajourée à la main par Salem Khmis"
             },
             "terracotta-planters": {
-                "title": "Pots de Fleurs en Terre Cuite",
-                "description": "Pots respirants produits en gammes coordonnées pour pépinières, jardins et boutiques.",
-                "alt": "Pots de fleurs en terre cuite faits main (image temporaire)"
+                "title": "Vases Festonnés & Pots Cannelés",
+                "description": "Lot coordonné de pots à bord ondulé avec anneaux et jardinières côtelées préparés pour commandes commerciales.",
+                "alt": "Série de pots festonnés et jardinières cannelées en atelier par Salem Khmis"
             },
             "garden-planter-large": {
                 "title": "Grande Jardinière d’Extérieur",
@@ -259,14 +259,14 @@ export default {
                 "alt": "Céramiques sur mesure pour l’hôtellerie (image temporaire)"
             },
             "workshop-batch-drying": {
-                "title": "Séchage Maîtrisé en Série",
-                "description": "Étagères organisées garantissant une évaporation régulière sur les commandes de gros volume.",
-                "alt": "Étagères de séchage en atelier (image temporaire)"
+                "title": "Claies de Séchage Multi-Niveaux",
+                "description": "Des dizaines de pots tournés aux cotes régulières alignés sur des étagères organisées pour un séchage homogène.",
+                "alt": "Étagères multi-niveaux remplies de pots crus identiques dans l’atelier de Salem Khmis"
             },
             "workshop-team-craft": {
-                "title": "Organisation de l’Atelier",
-                "description": "Coordination fluide entre tournage, tournassage, pose des anses et contrôle qualité.",
-                "alt": "Atelier de production céramique (image temporaire)"
+                "title": "Atelier de Production de Grands Vases",
+                "description": "Vue d’ensemble de l’atelier présentant une série de grands vases sculptés et les rayonnages de pièces finies.",
+                "alt": "Vue d’ensemble de l’atelier de céramique de Salem Khmis"
             }
         }
     },
@@ -276,7 +276,7 @@ export default {
             "title": "Le Processus de Fabrication Céramique",
             "subtitle": "Chaque création suit six étapes rigoureuses alliant sensibilité du geste et exigence de production."
         },
-        "placeholder_note": "Emplacements Médias : Les images et vidéos ci-dessous utilisent actuellement des supports libres de droits prêts à être remplacés par les séquences réelles de Salem Khmis.",
+        "placeholder_note": "Médias d’atelier : Les étapes 3 à 6 présentent les vidéos et photos authentiques de Salem Khmis ; les étapes 1 et 2 utilisent encore des illustrations temporaires.",
         "stages": {
             "clay_preparation": {
                 "title": "Préparation de l’Argile",
@@ -294,25 +294,25 @@ export default {
                 "title": "Tournage & Façonnage",
                 "summary": "Ouverture, montée des parois et mise en forme de bols, tasses, vases et pots.",
                 "details": "Le contrôle régulier des épaisseurs permet aussi bien des pièces uniques que des séries dépassant 100 tasses par jour.",
-                "alt": "Tournage et façonnage sur tour de potier (visuel temporaire)"
+                "alt": "Salem Khmis en plein tournage et façonnage sur le tour de potier"
             },
             "finishing": {
                 "title": "Finition & Détails",
                 "summary": "Tournassage des pieds, façonnage des anses et finitions de surface.",
                 "details": "À consistance cuir, chaque pièce reçoit ses anses, son lissage de bord et ses détails décoratifs.",
-                "alt": "Finition et tournassage de pièces en céramique (visuel temporaire)"
+                "alt": "Salem Khmis affinant un grand vase à l’estèque"
             },
             "drying": {
                 "title": "Séchage & Préparation",
                 "summary": "Séchage progressif et uniforme sur claies avant enfournement.",
                 "details": "Une gestion rigoureuse du séchage préserve les anses et assure la régularité des lots destinés à la cuisson.",
-                "alt": "Pièces crues en cours de séchage sur étagères (visuel temporaire)"
+                "alt": "Pièces crues en cours de séchage uniforme sur claies d’atelier"
             },
             "firing": {
                 "title": "Cuisson & Résultat Final",
                 "summary": "Cuisson au four et contrôle qualité final des pièces achevées.",
                 "details": "Chaque fournée est vérifiée pour sa solidité, son aspect de surface et sa conformité dimensionnelle.",
-                "alt": "Céramiques cuites prêtes après cuisson (visuel temporaire)"
+                "alt": "Grands vases sculptés finis et émaillés par Salem Khmis"
             }
         }
     },
@@ -359,7 +359,7 @@ export default {
         "integrity_note": "Précision : Le profil de formateur de Salem Khmis repose sur plus de 15 ans d’expérience artisanale vérifiée et 8 ans de direction d’atelier, sans revendication de diplômes académiques ou certifications externes non obtenus.",
         "cta_title": "Vous Recherchez un Formateur en Poterie Expérimenté ?",
         "cta_body": "Contactez Salem Khmis pour un poste d’enseignant pratique, un atelier intensif ou un programme de formation professionnelle.",
-        "primary_alt": "Photographie illustrative d’initiation au tour de potier (visuel de substitution)",
+        "primary_alt": "Salem Khmis démontrant le tournage et le profilage à l’estèque sur un grand vase",
         "secondary_alt": "Photographie illustrative de démonstration en atelier céramique (visuel de substitution)"
     },
     "production": {
@@ -413,7 +413,7 @@ export default {
         ],
         "target_title": "Un Profil Adapté aux Manufactures et Ateliers de Production",
         "target_body": "Qu’il s’agisse d’une usine de céramique, d’une manufacture artisanale ou d’un atelier structuré, Salem apporte immédiatement productivité, polyvalence technique et sens de l’organisation.",
-        "primary_alt": "Photographie illustrative d’un atelier de production céramique (visuel de substitution)",
+        "primary_alt": "Étagères de séchage multi-niveaux remplies de pots tournés identiques dans l’atelier de Salem Khmis",
         "secondary_alt": "Photographie illustrative de séries de tasses artisanales (visuel de substitution)"
     },
     "international": {
@@ -473,6 +473,7 @@ export default {
             "whatsapp_label": "WhatsApp",
             "linkedin_label": "Profil LinkedIn",
             "linkedin_cta": "Voir le profil LinkedIn",
+            "instagram_label": "Portfolio Instagram",
             "location_label": "Localisation actuelle",
             "location_value": "Tunisie (Disponible pour mobilité internationale)",
             "cv_heading": "Curriculum Vitae",

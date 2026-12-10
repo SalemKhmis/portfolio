@@ -15,20 +15,26 @@ defineProps({
     <article v-reveal class="card-clay overflow-hidden p-6 sm:p-8 lg:p-10">
         <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
             <div class="lg:col-span-6" :class="reversed ? 'lg:order-2' : ''">
-                <div class="relative aspect-[16/10] overflow-hidden rounded-2xl border border-clay-sand bg-clay-charcoal">
+                <div
+                    v-if="stage.video"
+                    class="flex justify-center overflow-hidden rounded-2xl border border-clay-sand bg-clay-charcoal p-3"
+                >
                     <video
-                        v-if="stage.video"
                         :poster="stage.image"
                         controls
                         muted
                         playsinline
                         preload="metadata"
-                        class="h-full w-full object-cover"
+                        class="aspect-[9/16] max-h-[460px] w-auto rounded-xl object-cover shadow-lg"
                     >
-                        <source :src="stage.video" type="video/webm" />
+                        <source :src="stage.video" type="video/mp4" />
                     </video>
+                </div>
+                <div
+                    v-else
+                    class="relative aspect-[4/3] overflow-hidden rounded-2xl border border-clay-sand bg-clay-beige"
+                >
                     <img
-                        v-else
                         :src="stage.image"
                         :alt="stage.alt || stage.title"
                         loading="lazy"

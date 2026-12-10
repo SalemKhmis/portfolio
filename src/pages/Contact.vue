@@ -377,6 +377,21 @@ async function submit() {
 
                                 <div class="rounded-2xl border border-clay-sand bg-clay-cream/70 p-4">
                                     <span class="text-xs font-semibold uppercase tracking-wider text-clay-brown">
+                                        {{ contactPage.channels.instagram_label }}
+                                    </span>
+                                    <a
+                                        :href="contactChannels.instagram_url"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        dir="ltr"
+                                        class="mt-1.5 block font-medium text-clay-terracotta hover:underline"
+                                    >
+                                        {{ contactChannels.instagram_handle }}
+                                    </a>
+                                </div>
+
+                                <div class="rounded-2xl border border-clay-sand bg-clay-cream/70 p-4">
+                                    <span class="text-xs font-semibold uppercase tracking-wider text-clay-brown">
                                         {{ contactPage.channels.location_label }}
                                     </span>
                                     <p class="mt-1.5 font-medium text-clay-charcoal">

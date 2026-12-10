@@ -67,7 +67,7 @@ export default {
             "primary_cta": "Explore My Work",
             "secondary_cta": "Contact Me",
             "scroll_hint": "Scroll to discover",
-            "media_alt": "Illustrative pottery wheel throwing workshop footage (temporary stock placeholder)"
+            "media_alt": "Salem Khmis throwing a large ceramic vessel on the pottery wheel in his Tunisian workshop"
         },
         "intro": {
             "eyebrow": "Experience & Craft",
@@ -133,8 +133,8 @@ export default {
                 "text": "Committed to clear, practical instruction that helps students and apprentices build confidence at the wheel and workbench."
             }
         ],
-        "portrait_alt": "Illustrative photograph of an artisan shaping clay on a pottery wheel (stock placeholder)",
-        "studio_alt": "Illustrative photograph of ceramic studio shelves (stock placeholder)"
+        "portrait_alt": "Salem Khmis seated at the pottery wheel shaping a clay vessel in front of drying racks",
+        "studio_alt": "Row of hand-pierced two-handled ceramic amphorae drying in Salem Khmis’s workshop"
     },
     "experience": {
         "page": {
@@ -157,7 +157,7 @@ export default {
                     "Preparing clay bodies and shaping diverse ceramic products in varying sizes.",
                     "Developing end-to-end practical knowledge of the complete pottery production workflow."
                 ],
-                "alt": "Illustrative photograph of traditional handmade pottery craft (stock placeholder)"
+                "alt": "Salem Khmis shaping clay on the pottery wheel in front of terracotta shelves"
             },
             "art_de_porterie": {
                 "period": "8 Years",
@@ -176,7 +176,7 @@ export default {
                     "Organizing workshop output to meet large quantities and strict customer deadlines.",
                     "Maintaining consistent product quality and finishing standards across batches."
                 ],
-                "alt": "Illustrative photograph of ceramic workshop production management (stock placeholder)"
+                "alt": "Salem Khmis workshop floor with tall sculpted ceramic vases (Art de Porterie)"
             }
         }
     },
@@ -186,7 +186,7 @@ export default {
             "title": "Ceramics, Forms & Production Craft",
             "subtitle": "Explore the range of ceramic products Salem Khmis throws, shapes, and manufactures—from individual decorative pieces to repeatable workshop collections."
         },
-        "placeholder_note": "Visual Notice: Images currently displayed are temporary royalty-free stock pottery visuals used as layout placeholders until Salem Khmis’s authentic workshop photography is uploaded.",
+        "placeholder_note": "Authenticity Note: Wheel throwing, sculpted tall vases, pierced lanterns, scalloped urns, and workshop drying racks show Salem Khmis’s authentic pieces and workshop; additional category items use temporary stock placeholders until photographed.",
         "categories": {
             "all": "All Works",
             "wheel_throwing": "Pottery Wheel Throwing",
@@ -199,14 +199,14 @@ export default {
         },
         "items": {
             "wheel-amphora": {
-                "title": "Wheel-Thrown Tall Vessel",
-                "description": "Balanced vertical silhouette thrown on the wheel, emphasizing smooth neck transitions and clean foot trimming.",
-                "alt": "Wheel-thrown ceramic vessel (stock placeholder image)"
+                "title": "Two-Tier Tall Vessel on the Wheel",
+                "description": "Large two-tier ceramic silhouette thrown and refined on the wheel using a shaping rib for clean symmetry.",
+                "alt": "Salem Khmis shaping a tall two-tier vessel on the pottery wheel"
             },
             "wheel-bowl-set": {
-                "title": "Nested Wheel-Thrown Bowls",
-                "description": "Consistent sizing and uniform wall gauge achieved through repeatable wheel-throwing technique.",
-                "alt": "Set of wheel-thrown pottery bowls (stock placeholder image)"
+                "title": "Large Wheel-Thrown Pottery Series",
+                "description": "Salem throwing large, uniform ceramic vessels in front of multi-tier workshop racks of matching pieces.",
+                "alt": "Salem Khmis throwing a large ceramic pot on the wheel in his workshop"
             },
             "handmade-tableware": {
                 "title": "Handmade Everyday Tableware",
@@ -214,24 +214,24 @@ export default {
                 "alt": "Handmade ceramic tableware (stock placeholder image)"
             },
             "traditional-pitcher": {
-                "title": "Traditional Tunisian-Inspired Pitcher",
-                "description": "Classic utility form celebrating North African and Mediterranean pottery heritage.",
-                "alt": "Traditional ceramic pitcher (stock placeholder image)"
+                "title": "Hand-Pierced Two-Handled Amphorae",
+                "description": "Batch of hand-carved openwork ceramic vessels with dual loop handles crafted in traditional Tunisian style.",
+                "alt": "Row of hand-pierced two-handled ceramic amphorae drying in Salem Khmis workshop"
             },
             "sculptural-vase": {
-                "title": "Terracotta Decorative Vase",
-                "description": "Warm earthy decorative vessel shaped to anchor residential, hotel, or gallery interiors.",
-                "alt": "Decorative terracotta vase (stock placeholder image)"
+                "title": "Glazed Sculptural Tall Vases",
+                "description": "Multi-bulb and geometric sculptural vases finished in warm cream, ivory, pale ochre, and blush glazes.",
+                "alt": "Finished glazed sculptural tall ceramic vases by Salem Khmis"
             },
             "textured-decor-vessel": {
-                "title": "Hand-Detailed Decorative Object",
-                "description": "Surface carving and tactile clay finishing applied at the leather-hard stage.",
-                "alt": "Textured decorative ceramic object (stock placeholder image)"
+                "title": "Hand-Carved Pierced Ceramic Lantern",
+                "description": "Intricate openwork lattice dome with sculpted relief wings hand-carved at the leather-hard stage on a banding wheel.",
+                "alt": "Hand-carved pierced spherical ceramic lantern on banding wheel by Salem Khmis"
             },
             "terracotta-planters": {
-                "title": "Classic Terracotta Flower Pots",
-                "description": "Breathable clay planters produced in coordinated sizes for nurseries, gardens, and retail.",
-                "alt": "Handmade terracotta flower pots (stock placeholder image)"
+                "title": "Scalloped Urns & Fluted Planters",
+                "description": "Coordinated workshop batch of wavy-rimmed handled urns and ribbed vertical planters shaped for commercial orders.",
+                "alt": "Workshop batch of scalloped-rim urns and fluted ceramic planters by Salem Khmis"
             },
             "garden-planter-large": {
                 "title": "Large Architectural Planter",
@@ -259,14 +259,14 @@ export default {
                 "alt": "Bespoke hospitality ceramic pieces (stock placeholder image)"
             },
             "workshop-batch-drying": {
-                "title": "Controlled Batch Drying",
-                "description": "Organized drying shelves maintaining even moisture release across large wholesale production runs.",
-                "alt": "Workshop drying shelves with ceramic pieces (stock placeholder image)"
+                "title": "Multi-Tier Batch Drying Racks",
+                "description": "Dozens of uniform wheel-thrown ceramic vessels arranged on organized wooden shelves for controlled drying.",
+                "alt": "Multi-tier drying shelves filled with uniform greenware ceramic pots in Salem Khmis workshop"
             },
             "workshop-team-craft": {
-                "title": "Coordinated Workshop Floor",
-                "description": "Daily production workflow aligning throwing, trimming, handle attachment, and quality inspection.",
-                "alt": "Ceramic workshop production floor (stock placeholder image)"
+                "title": "Sculptural Vase Production Floor",
+                "description": "Full workshop floor displaying sculpted multi-bulb floor vases alongside shelf-stored stoneware and terracotta.",
+                "alt": "Salem Khmis workshop floor with tall sculpted vases and ceramic shelving"
             }
         }
     },
@@ -276,7 +276,7 @@ export default {
             "title": "The Pottery Production Process",
             "subtitle": "Every piece follows six disciplined stages combining tactile skill, patience, and production consistency."
         },
-        "placeholder_note": "Media Slots Ready: Video and image frames below currently display royalty-free stock pottery placeholders and are structured for direct replacement with Salem’s workshop footage.",
+        "placeholder_note": "Workshop Media: Stages 3–6 showcase authentic workshop footage and photography by Salem Khmis; Stages 1–2 currently display temporary stock illustrations.",
         "stages": {
             "clay_preparation": {
                 "title": "Clay Preparation",
@@ -294,25 +294,25 @@ export default {
                 "title": "Wheel Throwing & Shaping",
                 "summary": "Opening, pulling, and profiling cylinders, bowls, mugs, vases, and planters.",
                 "details": "Consistent gauge control allows Salem to throw delicate one-off forms as well as matching production runs exceeding 100 cups per day.",
-                "alt": "Throwing and shaping clay on the pottery wheel (stock placeholder)"
+                "alt": "Salem Khmis throwing and shaping a ceramic vessel on the pottery wheel"
             },
             "finishing": {
                 "title": "Finishing & Detailing",
                 "summary": "Trimming bases, pulling and attaching handles, and refining surface details.",
                 "details": "At the leather-hard stage, pieces receive foot rings, ergonomic handles, rim smoothing, and decorative textures.",
-                "alt": "Trimming and detailing ceramic vessels (stock placeholder)"
+                "alt": "Salem Khmis refining a tall ceramic vessel with a shaping rib"
             },
             "drying": {
                 "title": "Drying & Pre-Firing Preparation",
                 "summary": "Staged, even air drying on organized racks before kiln loading.",
                 "details": "Controlled drying schedules protect rims and handles from stress fractures and keep large wholesale batches uniform.",
-                "alt": "Greenware pottery drying evenly on studio racks (stock placeholder)"
+                "alt": "Uniform greenware pottery drying evenly on workshop racks"
             },
             "firing": {
                 "title": "Firing & Final Ceramic Results",
                 "summary": "Kiln firing and final quality inspection of durable finished ceramics.",
                 "details": "Each fired batch is inspected for structural soundness, surface finish, dimensional accuracy, and readiness for packing or glazing.",
-                "alt": "Finished kiln-fired ceramic pieces (stock placeholder)"
+                "alt": "Finished glazed sculptural tall ceramic vases by Salem Khmis"
             }
         }
     },
@@ -359,7 +359,7 @@ export default {
         "integrity_note": "Note: Salem Khmis’s teaching profile is grounded in 15+ years of verified practical craft and 8 years managing an artisan workshop, without claiming formal academic degrees or external teaching certifications.",
         "cta_title": "Looking for an Experienced Pottery Instructor?",
         "cta_body": "Invite Salem Khmis for full-time teaching positions, seasonal studio residencies, or structured practical training workshops.",
-        "primary_alt": "Illustrative photograph of hands-on pottery wheel instruction (stock placeholder)",
+        "primary_alt": "Salem Khmis demonstrating shaping and rib finishing on a tall ceramic vessel",
         "secondary_alt": "Illustrative photograph of ceramic studio demonstration (stock placeholder)"
     },
     "production": {
@@ -413,7 +413,7 @@ export default {
         ],
         "target_title": "Built for Ceramic Factories & Artisan Workshops",
         "target_body": "Whether joining an industrial ceramic manufacturing facility, a boutique production studio, or a commercial pottery workshop, Salem brings immediate productivity, leadership, and technical versatility.",
-        "primary_alt": "Illustrative photograph of ceramic workshop production racks (stock placeholder)",
+        "primary_alt": "Multi-tier drying racks filled with uniform wheel-thrown pots in Salem Khmis’s workshop",
         "secondary_alt": "Illustrative photograph of batch handmade ceramic mugs (stock placeholder)"
     },
     "international": {
@@ -473,6 +473,7 @@ export default {
             "whatsapp_label": "WhatsApp",
             "linkedin_label": "LinkedIn Profile",
             "linkedin_cta": "View LinkedIn Profile",
+            "instagram_label": "Instagram Portfolio",
             "location_label": "Current Location",
             "location_value": "Tunisia (Available for International Relocation)",
             "cv_heading": "Curriculum Vitae",
