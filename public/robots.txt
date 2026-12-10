@@ -1,5 +1,4 @@
 User-agent: *
 Disallow:
 
-# Update the host below to your production domain before deploying
-Sitemap: /sitemap.xml
+Sitemap: https://portfolio-salem-khmis.vercel.app/sitemap.xml
