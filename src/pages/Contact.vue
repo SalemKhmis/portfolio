@@ -98,8 +98,10 @@ async function submit() {
                 headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
                 body: JSON.stringify({
                     access_key: web3formsKey,
-                    from_name: form.name.trim(),
+                    name: form.name.trim(),
+                    from_name: `${form.name.trim()} (Portfolio)`,
                     email: form.email.trim(),
+                    replyto: form.email.trim(),
                     company: form.company.trim(),
                     country: form.country.trim(),
                     subject: `[Salem Khmis Portfolio] ${form.subject.trim()}`,
